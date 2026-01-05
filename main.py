@@ -3,7 +3,9 @@ import streamlit as st
 import asyncio
 from agents import Agent, Runner
 from connection import config
+import os
 
+os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
 # -------- Agent Definition --------
 pythontutor = Agent(
     name="Python Tutor",
